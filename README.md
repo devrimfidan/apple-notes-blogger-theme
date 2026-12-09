@@ -106,6 +106,6 @@ We would love to hear your thoughts!
 - How can we make the writing experience better?
 
 ## Credits
-Based on the original [Apple Notes Blogger Theme](https://github.com/muddassirhq/apple-notes-blogger-theme) by Muddassir Hussain.
+Based on the original [Apple Notes Blogger Theme](https://github.com/muddassirhq/apple-notes-blogger-theme) by MuddassirHQ ([@muddassirhq](https://github.com/muddassirhq)).
 
 *Inspired by the elegance of Apple Notes, built for the flexibility of Blogger.*
